@@ -1,0 +1,11 @@
+### Greeting sem parâmetro
+GET http://localhost:8080/greeting HTTP/1.1
+Content-Type: application/json
+
+###
+
+### Greeting com nome
+GET http://localhost:8080/greeting?name=Erudio HTTP/1.1
+Content-Type: application/json
+
+###
